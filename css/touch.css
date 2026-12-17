@@ -1,0 +1,18 @@
+/* =====================================================================
+   TOUCH VIEW (iPad): big targets for fingers
+   Every rule here only applies when the body has class "view-touch".
+   ===================================================================== */
+body.view-touch {
+  --tap: 44px;     /* minimum finger size for every button */
+  --row: 50px;     /* height of each part row in the clip grid */
+  --side: 200px;   /* width of the track sound panel on the right */
+}
+
+/* Fingers can't hover, so nothing depends on hover here */
+
+
+/* Track headers and clip launch buttons at full finger size */
+body.view-touch #matrix { grid-template-rows: 52px; --row: 56px; }
+body.view-touch .thdr .mute { min-width: 44px; min-height: 44px; }
+body.view-touch .cell-go { width: 44px; height: 44px; min-width: 44px; min-height: 44px; }
+body.view-touch .chip { min-width: 44px; }

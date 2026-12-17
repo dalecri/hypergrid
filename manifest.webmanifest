@@ -1,0 +1,10 @@
+{
+  "name": "HYPERGRID",
+  "short_name": "HYPERGRID",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090a0e",
+  "theme_color": "#090a0e"
+}

@@ -1,0 +1,49 @@
+/* =====================================================================
+   DESK VIEW (PC): denser layout in the HYPERGRID v1 style
+   Every rule here only applies when the body has class "view-desk".
+   ===================================================================== */
+body.view-desk {
+  --tap: 30px;     /* button height with a mouse */
+  --row: 40px;     /* height of each part row in the clip grid */
+  --side: 190px;   /* width of the track sound panel on the right */
+  font-size: 13px;
+}
+
+/* Smaller, squarer controls like v1 */
+body.view-desk button,
+body.view-desk select,
+body.view-desk input[type="text"] {
+  font-size: 11px;
+  border-radius: 4px;
+  padding: 0 8px;
+}
+body.view-desk button:hover,
+body.view-desk select:hover { border-color: var(--border-bright); background: #2b3042; }
+body.view-desk button.on:hover { background: var(--accent, var(--text-0)); }
+body.view-desk #btn-play { min-width: 72px; font-size: 12px; }
+body.view-desk #bpm-val { font-size: 13px; }
+body.view-desk #topbar { padding: 6px 10px; gap: 8px; }
+
+/* Clip grid */
+body.view-desk #matrix { grid-template-rows: 32px; gap: 5px; }
+body.view-desk .thdr { border-radius: 5px; font-size: 11px; }
+body.view-desk .thdr .mute { min-width: 24px; min-height: 22px; font-size: 10px; }
+body.view-desk .cell { border-radius: 5px; padding: 3px 4px 5px 6px; }
+body.view-desk .cell:hover { border-color: var(--border-bright); }
+body.view-desk .cell-name { font-size: 10px; }
+body.view-desk .cell-go { width: 26px; height: 26px; min-width: 26px; min-height: 26px; font-size: 10px; }
+body.view-desk .btn-scene { font-size: 11px; }
+body.view-desk .chip { min-width: 30px; }
+
+/* Editor */
+body.view-desk #editor { height: clamp(260px, 40vh, 480px); }
+body.view-desk .pill { font-size: 11px; border-radius: 4px; }
+body.view-desk #ed-body,
+body.view-desk #ed-side { border-radius: 6px; }
+body.view-desk .seg button:first-child { border-radius: 4px 0 0 4px; }
+body.view-desk .seg button:last-child { border-radius: 0 4px 4px 0; }
+body.view-desk .slbl { font-size: 11px; }
+body.view-desk .ch-slot { font-size: 24px; border-radius: 8px; }
+body.view-desk .cbtn { font-size: 14px; }
+body.view-desk input[type="range"] { height: 24px; }
+body.view-desk input[type="range"]::-webkit-slider-thumb { width: 18px; height: 18px; margin-top: -6px; }

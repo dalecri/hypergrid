@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!-- HYPERGRID: shell page. It only loads the styles and scripts.
+     Scripts load in order with "defer"; main.js starts the app last. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="theme-color" content="#090a0e" />
+<title>HYPERGRID</title>
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="stylesheet" href="css/base.css?v=1a" />
+<link rel="stylesheet" href="css/touch.css?v=1a" />
+<link rel="stylesheet" href="css/desk.css?v=1a" />
+</head>
+<body>
+<script src="js/view.js?v=1a"></script>
+<div id="app">
+  <!-- TOP BAR: play, tempo, key, undo, record, menu -->
+  <div id="topbar">
+    <button id="btn-play">▶ PLAY</button>
+    <div id="beat-dots">
+      <div class="bdot"></div><div class="bdot"></div><div class="bdot"></div><div class="bdot"></div>
+    </div>
+    <div class="grp">
+      <span class="lbl">TEMPO</span>
+      <button id="bpm-dn">−</button>
+      <span id="bpm-val">132</span>
+      <button id="bpm-up">+</button>
+    </div>
+    <div class="grp">
+      <span class="lbl">KEY</span>
+      <select id="sel-root"></select>
+      <select id="sel-mood"></select>
+    </div>
+    <div class="grp">
+      <button id="btn-undo">↶</button>
+      <button id="btn-redo">↷</button>
+    </div>
+    <div class="grp">
+      <button id="btn-rec">● REC</button>
+      <select id="sel-rec">
+        <option value="4">4 bars</option>
+        <option value="8" selected>8 bars</option>
+        <option value="16">16 bars</option>
+        <option value="song">Song</option>
+      </select>
+      <button id="btn-wav" hidden>SAVE WAV</button>
+    </div>
+    <div class="grp" style="margin-left:auto;">
+      <button id="btn-menu">⋯</button>
+    </div>
+  </div>
+
+  <div id="menu" hidden>
+    <button id="m-save">Save project file</button>
+    <button id="m-open">Open project file</button>
+    <button id="m-demo">Load demo</button>
+    <button id="m-empty">Start empty</button>
+    <button id="m-view">Switch view</button>
+    <input type="file" id="file-load" accept=".json,application/json" style="display:none" />
+  </div>
+
+  <!-- CLIP GRID + SONG STRIP -->
+  <div id="workspace">
+    <div id="matrix"></div>
+    <div id="song-strip"></div>
+  </div>
+
+  <!-- EDITOR (bottom) -->
+  <div id="editor">
+    <div id="ed-main">
+      <div id="ed-bar"></div>
+      <div id="ed-body"></div>
+    </div>
+    <div id="ed-side"></div>
+  </div>
+</div>
+
+<script defer src="js/config.js?v=1a"></script>
+<script defer src="js/state.js?v=1a"></script>
+<script defer src="js/audio.js?v=1a"></script>
+<script defer src="js/io.js?v=1a"></script>
+<script defer src="js/grid.js?v=1a"></script>
+<script defer src="js/song.js?v=1a"></script>
+<script defer src="js/editors/steps.js?v=1a"></script>
+<script defer src="js/editors/safe-grid.js?v=1a"></script>
+<script defer src="js/editors/chords.js?v=1a"></script>
+<script defer src="js/mixer.js?v=1a"></script>
+<script defer src="js/main.js?v=1a"></script>
+</body>
+</html>
